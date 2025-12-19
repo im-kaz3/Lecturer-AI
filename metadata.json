@@ -1,0 +1,5 @@
+{
+  "name": "Lecturer AI",
+  "description": "Convert academic text into engaging, professional audio lectures using Gemini 2.5 TTS.",
+  "requestFramePermissions": []
+}
